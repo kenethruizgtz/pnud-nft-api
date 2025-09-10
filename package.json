@@ -1,0 +1,20 @@
+{
+  "name": "pnud-nft-api",
+  "version": "1.0.0",
+  "description": "API para proyectos de impacto ambiental con metadata NFT compatible con OpenSea",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^14.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "19.1.12",
+    "typescript": "^5.0.0"
+  }
+}
